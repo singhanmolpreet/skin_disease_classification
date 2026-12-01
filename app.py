@@ -47,7 +47,7 @@ if uploaded_file is not None:
     image_bgr = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
     image_rgb = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2RGB)
 
-    st.image(image_rgb, caption="Uploaded image", use_column_width=True)
+    st.image(image_rgb, caption="Uploaded image", width='content')
 
     img_input = preprocess(image_rgb)
     probs = model.predict(img_input, verbose=0)[0]
