@@ -61,7 +61,7 @@ ham10000_deploy/
    ```
 4. Run the app:
    ```
-   python app.py
+   streamlit run app.py
    ```
 5. Open the local URL printed in the terminal (usually `http://127.0.0.1:7860`).
 
