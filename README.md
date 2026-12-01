@@ -1,6 +1,6 @@
 # HAM10000 Skin Lesion Classifier
 
-CNN-based 7-class skin lesion classifier trained on the HAM10000 dataset, with a local Gradio interface for inference.
+CNN-based 7-class skin lesion classifier trained on the HAM10000 dataset, with a local streamlit interface for inference.
 
 ## Classes
 | Code | Full name |
